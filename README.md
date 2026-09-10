@@ -3,7 +3,7 @@
 <h2>🎮 Game Development Projects:</h2>
 
 - <b>Games Creating using Unity</b>
-  - [Mini Games Collection]((https://ravenrealmgames.itch.io/))
+  - [Mini Games Collection](https://ravenrealmgames.itch.io/)
 
 <h2>🤖 AI / Deep Learning Projects:</h2>
 
