@@ -2,10 +2,8 @@
 
 <h2>🎮 Game Development Projects:</h2>
 
-- <b>Game Created With Godot </b>
-  - [Egg Jump](https://github.com/YADHUKISHANTR/Egg-Game) 
 - <b>Games Creating using Unity</b>
-  - [Mini Games Collection](https://github.com/YADHUKISHANTR/Unity-Mini-Games)
+  - [Mini Games Collection]((https://ravenrealmgames.itch.io/))
 
 <h2>🤖 AI / Deep Learning Projects:</h2>
 
