@@ -7,6 +7,7 @@
 <p>Building intelligent systems, interactive games, and tools that solve real-world problems.</p>
 
 <br clear="both" />
+
 ## 🏆 Achievements
 
 - **$1,000 Prize Winner — Base44 Nitro Game Jam**
